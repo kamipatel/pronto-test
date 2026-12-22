@@ -5,7 +5,7 @@
     <label>Customer</label>
     <referenceTo>Contact</referenceTo>
     <relationshipLabel>Customer Orders</relationshipLabel>
-    <relationshipName>Orders</relationshipName>
+    <relationshipName>Pronto_Orders</relationshipName>
     <required>true</required>
     <trackTrending>false</trackTrending>
     <type>Lookup</type>
